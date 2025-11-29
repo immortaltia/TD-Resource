@@ -1,0 +1,272 @@
+[
+  {
+    "id": "elysian_aegis",
+    "name": "Elysian Aegis",
+    "rarity": "Legendary",
+    "effects": [
+      { "property": "MaxHP", "type": "multiply", "value": 0.94 },
+      { "property": "Armor", "type": "multiply", "value": 0.83 }
+    ]
+  },
+  {
+    "id": "promethean_ember",
+    "name": "Promethean Ember",
+    "rarity": "Legendary",
+    "effects": [
+      { "property": "Attack", "type": "multiply", "value": 0.94 },
+      { "property": "AttackSpeed", "type": "multiply", "value": 0.83 }
+    ]
+  },
+  {
+    "id": "hermetic_wing",
+    "name": "Hermetic Wing",
+    "rarity": "Legendary",
+    "effects": [
+      { "property": "Range", "type": "multiply", "value": 0.94 },
+      { "property": "AoE", "type": "multiply", "value": 0.83 }
+    ]
+  },
+  {
+    "id": "thorbolt",
+    "name": "Thorbolt",
+    "rarity": "Legendary",
+    "effects": [
+      { "property": "MultiShot", "type": "ceilMultiply", "value": 0.94 },
+      { "property": "AttackSpeed", "type": "multiply", "value": 0.83 }
+    ]
+  },
+  {
+    "id": "gaian_pulse",
+    "name": "Gaian Pulse",
+    "rarity": "Legendary",
+    "effects": [
+      { "property": "Regen", "type": "multiply", "value": 0.94 },
+      { "property": "MaxHP", "type": "multiply", "value": 0.83 }
+    ]
+  },
+  {
+    "id": "hadean_mantle",
+    "name": "Hadean Mantle",
+    "rarity": "Legendary",
+    "effects": [
+      { "property": "AoE", "type": "multiply", "value": 0.94 },
+      { "property": "Attack", "type": "multiply", "value": 0.68 }
+    ]
+  },
+  {
+    "id": "titanic_heart",
+    "name": "Titanic Heart",
+    "rarity": "Mythic",
+    "effects": [
+      { "property": "MaxHP", "type": "multiply", "value": 1.25 },
+      { "property": "Armor", "type": "multiply", "value": 1.10 }
+    ]
+  },
+  {
+    "id": "seraphic_core",
+    "name": "Seraphic Core",
+    "rarity": "Mythic",
+    "effects": [
+      { "property": "Regen", "type": "multiply", "value": 1.25 },
+      { "property": "MaxHP", "type": "multiply", "value": 1.10 }
+    ]
+  },
+  {
+    "id": "guardian_resolve",
+    "name": "Guardian's Resolve",
+    "rarity": "Mythic",
+    "effects": [
+      { "property": "Armor", "type": "multiply", "value": 1.25 },
+      { "property": "MaxHP", "type": "multiply", "value": 1.10 }
+    ]
+  },
+  {
+    "id": "dawns_fang",
+    "name": "Dawn's Fang",
+    "rarity": "Mythic",
+    "effects": [
+      { "property": "Attack", "type": "multiply", "value": 1.25 },
+      { "property": "AttackSpeed", "type": "multiply", "value": 1.10 }
+    ]
+  },
+  {
+    "id": "farreach_sigil",
+    "name": "Farreach Sigil",
+    "rarity": "Mythic",
+    "effects": [
+      { "property": "Range", "type": "multiply", "value": 1.25 },
+      { "property": "AoE", "type": "multiply", "value": 1.10 }
+    ]
+  },
+  {
+    "id": "olympus_volley",
+    "name": "Olympus Volley",
+    "rarity": "Mythic",
+    "effects": [
+      { "property": "MultiShot", "type": "ceilMultiply", "value": 1.25 },
+      { "property": "AttackSpeed", "type": "multiply", "value": 1.10 }
+    ]
+  },
+  {
+    "id": "terraheart_core",
+    "name": "Terraheart Core",
+    "rarity": "Planetar",
+    "effects": [
+      { "property": "MaxHP", "type": "multiply", "value": 1.95 },
+      { "property": "Armor", "type": "multiply", "value": 1.72 }
+    ]
+  },
+  {
+    "id": "gaian_vitality",
+    "name": "Gaian Vitality",
+    "rarity": "Planetar",
+    "effects": [
+      { "property": "Regen", "type": "multiply", "value": 1.95 },
+      { "property": "MaxHP", "type": "multiply", "value": 1.72 }
+    ]
+  },
+  {
+    "id": "orbital_aegis",
+    "name": "Orbital Aegis",
+    "rarity": "Planetar",
+    "effects": [
+      { "property": "Armor", "type": "multiply", "value": 1.95 },
+      { "property": "MaxHP", "type": "multiply", "value": 1.72 }
+    ]
+  },
+  {
+    "id": "solar_pike",
+    "name": "Solar Pike",
+    "rarity": "Planetar",
+    "effects": [
+      { "property": "Attack", "type": "multiply", "value": 1.95 },
+      { "property": "AttackSpeed", "type": "multiply", "value": 1.72 }
+    ]
+  },
+  {
+    "id": "horizon_beacon",
+    "name": "Horizon Beacon",
+    "rarity": "Planetar",
+    "effects": [
+      { "property": "Range", "type": "multiply", "value": 1.95 },
+      { "property": "AoE", "type": "multiply", "value": 1.72 }
+    ]
+  },
+  {
+    "id": "tectonic_volley",
+    "name": "Tectonic Volley",
+    "rarity": "Planetar",
+    "effects": [
+      { "property": "MultiShot", "type": "ceilMultiply", "value": 1.95 },
+      { "property": "AttackSpeed", "type": "multiply", "value": 1.72 }
+    ]
+  },
+  {
+    "id": "pulsar_heart",
+    "name": "Pulsar Heart",
+    "rarity": "Stellar",
+    "effects": [
+      { "property": "MaxHP", "type": "multiply", "value": 2.44 },
+      { "property": "Armor", "type": "multiply", "value": 2.15 }
+    ]
+  },
+  {
+    "id": "nebula_core",
+    "name": "Nebula Core",
+    "rarity": "Stellar",
+    "effects": [
+      { "property": "Regen", "type": "multiply", "value": 2.44 },
+      { "property": "MaxHP", "type": "multiply", "value": 2.15 }
+    ]
+  },
+  {
+    "id": "nova_aegis",
+    "name": "Nova Aegis",
+    "rarity": "Stellar",
+    "effects": [
+      { "property": "Armor", "type": "multiply", "value": 2.44 },
+      { "property": "MaxHP", "type": "multiply", "value": 2.15 }
+    ]
+  },
+  {
+    "id": "supernova_lance",
+    "name": "Supernova Lance",
+    "rarity": "Stellar",
+    "effects": [
+      { "property": "Attack", "type": "multiply", "value": 2.44 },
+      { "property": "AttackSpeed", "type": "multiply", "value": 2.15 }
+    ]
+  },
+  {
+    "id": "photon_beacon",
+    "name": "Photon Beacon",
+    "rarity": "Stellar",
+    "effects": [
+      { "property": "Range", "type": "multiply", "value": 2.44 },
+      { "property": "AoE", "type": "multiply", "value": 2.15 }
+    ]
+  },
+  {
+    "id": "stellar_barrage",
+    "name": "Stellar Barrage",
+    "rarity": "Stellar",
+    "effects": [
+      { "property": "MultiShot", "type": "ceilMultiply", "value": 2.44 },
+      { "property": "AttackSpeed", "type": "multiply", "value": 2.15 }
+    ]
+  },
+  {
+    "id": "event_horizon_core",
+    "name": "Event Horizon Core",
+    "rarity": "Quazar",
+    "effects": [
+      { "property": "MaxHP", "type": "multiply", "value": 3.05 },
+      { "property": "Armor", "type": "multiply", "value": 2.69 }
+    ]
+  },
+  {
+    "id": "accretion_essence",
+    "name": "Accretion Essence",
+    "rarity": "Quazar",
+    "effects": [
+      { "property": "Regen", "type": "multiply", "value": 3.05 },
+      { "property": "MaxHP", "type": "multiply", "value": 2.69 }
+    ]
+  },
+  {
+    "id": "relativistic_shield",
+    "name": "Relativistic Shield",
+    "rarity": "Quazar",
+    "effects": [
+      { "property": "Armor", "type": "multiply", "value": 3.05 },
+      { "property": "MaxHP", "type": "multiply", "value": 2.69 }
+    ]
+  },
+  {
+    "id": "relativistic_jet",
+    "name": "Relativistic Jet",
+    "rarity": "Quazar",
+    "effects": [
+      { "property": "Attack", "type": "multiply", "value": 3.05 },
+      { "property": "AttackSpeed", "type": "multiply", "value": 2.69 }
+    ]
+  },
+  {
+    "id": "quasar_reach",
+    "name": "Quasar Reach",
+    "rarity": "Quazar",
+    "effects": [
+      { "property": "Range", "type": "multiply", "value": 3.05 },
+      { "property": "AoE", "type": "multiply", "value": 2.69 }
+    ]
+  },
+  {
+    "id": "singularity_volley",
+    "name": "Singularity Volley",
+    "rarity": "Quazar",
+    "effects": [
+      { "property": "MultiShot", "type": "ceilMultiply", "value": 3.05 },
+      { "property": "AttackSpeed", "type": "multiply", "value": 2.69 }
+    ]
+  }
+]
